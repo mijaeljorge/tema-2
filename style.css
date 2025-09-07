@@ -1,0 +1,7 @@
+nav(
+    top:0;
+    width: 100%;
+    height:60px;
+    position: fixed
+    background-color: rgba(161, 100, 161, 0.425);
+)

@@ -4,18 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tec Emergente</title>
+    <link rel="stylesheet.js" href="style.css">
 </head>
-<body>
+<body >
     <header>
+        <h3><a name="sec1">Menu </a></h3>
         <nav>
             <ul>
-                <li><a href="#title">Inicio</a></li>
-                <li><a href="#skills">Habilidades</a></li>
-                <li><a href="#learning">Información</a></li>
+                <li><a href="#sec1">Inicio</a></li>
+                <li><a href="#sec2">Temas</a></li>
+                <li><a href="#sec3">Formulario</a></li>
             </ul>
         </nav> 
     </header>
     <main> 
+        <hr>
+    <h3><a name="sec2">Temas</a></h3>
     <h1>Html-CSS-Javascript</h1>
     </main>
     <article>
@@ -51,20 +55,28 @@
     </ul>
     <h3>Temario a trabajar </h3>
     <ol>
-        <li>HTML</li> <a href="https://es.wikipedia.org/wiki/HTML"><img src="html.svg" alt="logo html" width="300px" height="auto"></a> 
-        <li>CSS</li> <a href="https://es.wikipedia.org/wiki/CSS"> <img src="css.svg" alt="logo css" width="300px" height="auto"></a>
-        <li>JavaScript</li> <a href="https://es.wikipedia.org/wiki/JavaScript"> <img src="javascript.svg" alt="logo javascript" width="300px" height="auto"></a>
+        <li>HTML</li> <a href="https://es.wikipedia.org/wiki/HTML"><img src="html.png" alt="logo html" width="300px" height="auto"></a> 
+        <li>CSS</li> <a href="https://es.wikipedia.org/wiki/CSS"> <img src="css.png" alt="logo css" width="300px" height="auto"></a>
+        <li>JavaScript</li> <a href="https://es.wikipedia.org/wiki/JavaScript"> <img src="js.png" alt="logo javascript" width="300px" height="auto"></a>
     </ol>
-    <footer style="background-color: rgba(187, 183, 157, 0.566); border: 2px, solid, black; padding: 20px;">
+    <hr>
+    <footer>
+        <h3><a name="sec3">Formulario</a></h3>
         <form action="">
-            <h2>¡Quiero información del curso!</h2>
+            <h2>Registro de personas</h2>
+            <label>Nombres</label>
             <input class="inputs" type="text" name="nombre" placeholder="Ana Martinez" required>
             <br>
+            <label>Apellidos</label>
             <input class="inputs" type="email" name="correo" placeholder="ejemplo@outlook.com" required >
             <br>
-            <input id="inputbuttom" type="submit" value="Enviar">            
+            <label>Edad</label>
+            <input type="number" name="edad" >
+            <label>Fecha</label>     
+            <input id="fecha" type="date"> 
+            <input id="inputbuttom" type="submit" value="Enviar">   
+               
         </form>    
-    <a href="https://cursos.databoosters.mx/">Página principal</a>
     </footer>
 </body>
 </html>
