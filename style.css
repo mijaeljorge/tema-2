@@ -1,7 +1,108 @@
-nav(
-    top:0;
+nav {
+    top: 0;
     width: 100%;
-    height:60px;
-    position: fixed
-    background-color: rgba(161, 100, 161, 0.425);
-)
+    height: 60px;
+    position: fixed;
+    background-color: rgba(75, 175, 233, 1);
+}
+.inputs{
+    margin: 15px;
+    width: 30%;
+    height: 80%;
+    
+}
+#inputbuttom{
+    margin: 15px;
+    height: 30px;
+    background-color: blue;
+    cursor: pointer; width: 80%;
+    
+}
+
+article{
+    p, a{
+        color: rgb(56, 13, 247);
+        font-family: 'Times New Roman', 'Times New Roman', Times, serif;
+
+    }
+    p{
+         font-size: 1rem;
+    }
+    a{
+         font-size: 2rem;
+    }
+}
+h1{
+    color: rgb(2, 2, 66);
+}
+#modelo{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(67, 67, 223, 1);
+   justify-content: center;
+   align-content: center;
+   
+   padding: 10px;
+    gap: 10px;
+    figure{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        background-color: rgba(89, 196, 47, 1);
+        img{
+            margin: 10px;
+            padding: 10px;
+            border: black 2px solid;
+            border-radius: 25px;
+        }
+    }
+}
+#home{
+    display: grid;
+    grid-template-columns: 4fr 4fr;
+    grid-template-rowns: 4fr 4fr;
+    
+    #home{
+        grid-columns: 1/2;
+        grid-row: 1/2;
+    }
+    #home1{
+        grid-columns: 2/2;
+        grid-row: 4/2;
+    }
+    #home,#home1{
+        display: flex;
+        flex-direction: column;
+        background-color:  rgba(11, 80, 145, 0.79);
+        padding: 20px;
+        margin: 10px;
+        justify-content: center;
+        align-content: center;
+        box-shadow: 2px 2px  rgba(0, 0, 0, 1);
+    }
+   
+
+}
+h3{
+    transition: transform 0.5s ease, transform 0.5s ease-in-out;
+
+}
+h3:hover{
+    transform: rotate3d(1, 1, 0, 10deg) scale(1.1);
+}
+a{
+    text-decoration: none;
+    color:rgb(58, 88, 8);
+    font-weight: bold;
+    transition: transform 0.4s ease-in, transform 0.4s ease-in-out;
+
+}
+a:hover{
+    transform: scale(1.1);
+    color: black;
+    font-weight: bold;
+}
+.inputs:hover{
+   
+    box-shadow: inset 2px 2px 5px red, inset -2px -2px 5px blue;
+}
