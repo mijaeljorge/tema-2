@@ -3,28 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tec Emergente</title>
+    <title>Tecnologias1 Emergente</title>
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet.js" href="style.css">
+    <script src="javascript.js"></script>
 </head>
-<body >
+<body>
     <header>
         <h3><a name="sec1">Menu </a></h3>
         <nav>
-            <ul>
-                <li><a href="#sec1">Inicio</a></li>
-                <li><a href="#sec2">Temas</a></li>
-                <li><a href="#sec3">Formulario</a></li>
+            <ul style="display: flex; list-style: none; justify-content: space-around;">
+                <li class="divhome item1"><a href="#sec1">Inicio</a></li>
+                <li class="divhome item2"><a href="#sec2">Temas</a></li>
+                <li class="divhome item3"><a href="#sec3">Formulario</a></li>
             </ul>
         </nav> 
+        <nav style="background-color: rgba(238, 15, 15, 0.178) !important; z-index: -1;">
+
+        </nav>
     </header>
     <main> 
         <hr>
     <h3><a name="sec2">Temas</a></h3>
     <h1>Html-CSS-Javascript</h1>
     </main>
+    <div id="home">
+        <div id="home">
+            
+            <h3 class="divhome">¿que se quietre aprender?</3>
+            <h3 class="divhome">¿que se  aprendera?</3>
+                    
+        </div>
+        <div id="home1">
+                <a class="divhome">conceptos basicos de html</a>
+                <a class="divhome">conceptos basicos de css</a>
+        </div>
+    </div>
     <article>
-    <p>desarrollo web</p>
-    <a href="Plan_estudio.pdf" >Visualizar acá el temario detallado</a>
+    <p>desarrollo web formativo desde cero para el aprendizaje de las herramientas de crecion</p>
+    <a href="Taha.pdf" >Visualizar horario 2025 sistemas</a>
     </article>
     <h3>Habilidades que se aprenderán</h3>
     <ul>
@@ -53,29 +70,43 @@
             </tr>
         </table>
     </ul>
+   
     <h3>Temario a trabajar </h3>
-    <ol>
-        <li>HTML</li> <a href="https://es.wikipedia.org/wiki/HTML"><img src="html.png" alt="logo html" width="300px" height="auto"></a> 
-        <li>CSS</li> <a href="https://es.wikipedia.org/wiki/CSS"> <img src="css.png" alt="logo css" width="300px" height="auto"></a>
-        <li>JavaScript</li> <a href="https://es.wikipedia.org/wiki/JavaScript"> <img src="js.png" alt="logo javascript" width="300px" height="auto"></a>
-    </ol>
+    <div id="modelo">
+    <figure>
+        <a target="_blank" href="https://es.wikipedia.org/wiki/HTML">
+            <img src="html.png" alt="logo html" width="300px">
+        </a>
+        <figcaption>HTML</figcaption>
+    </figure>
+    
+    <figure>
+        <img src="css.png" alt="logo css" width="300px">
+        <figcaption>CSS</figcaption>
+    </figure>
+
+    <figure>
+        <img src="js.png" alt="logo javascript" width="300px">
+        <figcaption>JavaScript</figcaption>
+    </figure>
+    </div>
     <hr>
-    <footer>
+    <footer style="background-color: rgb(21, 236, 236); border: 2px, solid, black;">
         <h3><a name="sec3">Formulario</a></h3>
         <form action="">
             <h2>Registro de personas</h2>
             <label>Nombres</label>
-            <input class="inputs" type="text" name="nombre" placeholder="Ana Martinez" required>
+            <input class="inputs" type="text" name="nombre" placeholder="Ana Martinez" required >
             <br>
             <label>Apellidos</label>
-            <input class="inputs" type="email" name="correo" placeholder="ejemplo@outlook.com" required >
+            <input class="inputs" type="email" name="correo" placeholder="ejemplo@outlook.com" required  >
             <br>
             <label>Edad</label>
-            <input type="number" name="edad" >
+            <input class="inputs" type="number" name="edad" >
             <label>Fecha</label>     
-            <input id="fecha" type="date"> 
+            <input class="inputs" id="fecha" type="date"> <br>
             <input id="inputbuttom" type="submit" value="Enviar">   
-               
+              <br> 
         </form>    
     </footer>
 </body>
